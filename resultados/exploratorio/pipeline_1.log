@@ -1,0 +1,126 @@
+>> calibracao.py
+calibracao.jsonl: 0 feitas, 405 pendentes
+calibracao.jsonl: 10/405 (0 s)
+calibracao.jsonl: 20/405 (1 s)
+calibracao.jsonl: 30/405 (17 s)
+calibracao.jsonl: 40/405 (37 s)
+calibracao.jsonl: 50/405 (88 s)
+calibracao.jsonl: 60/405 (121 s)
+calibracao.jsonl: 70/405 (143 s)
+calibracao.jsonl: 80/405 (158 s)
+calibracao.jsonl: 90/405 (160 s)
+calibracao.jsonl: 100/405 (161 s)
+calibracao.jsonl: 110/405 (194 s)
+calibracao.jsonl: 120/405 (237 s)
+calibracao.jsonl: 130/405 (293 s)
+calibracao.jsonl: 140/405 (318 s)
+calibracao.jsonl: 150/405 (330 s)
+calibracao.jsonl: 160/405 (335 s)
+calibracao.jsonl: 170/405 (336 s)
+calibracao.jsonl: 180/405 (336 s)
+calibracao.jsonl: 190/405 (355 s)
+calibracao.jsonl: 200/405 (408 s)
+calibracao.jsonl: 210/405 (471 s)
+calibracao.jsonl: 220/405 (491 s)
+calibracao.jsonl: 230/405 (500 s)
+calibracao.jsonl: 240/405 (505 s)
+calibracao.jsonl: 250/405 (506 s)
+calibracao.jsonl: 260/405 (507 s)
+calibracao.jsonl: 270/405 (516 s)
+calibracao.jsonl: 280/405 (601 s)
+calibracao.jsonl: 290/405 (662 s)
+calibracao.jsonl: 300/405 (700 s)
+calibracao.jsonl: 310/405 (710 s)
+calibracao.jsonl: 320/405 (716 s)
+calibracao.jsonl: 330/405 (717 s)
+calibracao.jsonl: 340/405 (718 s)
+calibracao.jsonl: 350/405 (721 s)
+calibracao.jsonl: 360/405 (777 s)
+calibracao.jsonl: 370/405 (848 s)
+calibracao.jsonl: 380/405 (892 s)
+calibracao.jsonl: 390/405 (904 s)
+calibracao.jsonl: 400/405 (908 s)
+calibracao.jsonl: 405/405 (921 s)
+  B=5 NP=1 rho=0.2: gap 0.000%, t 7.9 s (15 execuções)
+  B=20 NP=1 rho=0.1: gap 0.000%, t 9.0 s (15 execuções)
+  B=10 NP=3 rho=0.1: gap 0.000%, t 9.9 s (15 execuções)
+  B=5 NP=1 rho=0.1: gap 0.000%, t 10.6 s (15 execuções)
+  B=10 NP=1 rho=0.1: gap 0.000%, t 11.2 s (15 execuções)
+combinação escolhida: {'abelhas': 5, 'np': 1, 'rho': 0.2, 'max_iter': 1000, 'max_sem_melhora': 300}
+>> final.py abelhas=5 np=1 rho=0.2 max_iter=1000 max_sem_melhora=300
+final.jsonl: 0 feitas, 265 pendentes
+final.jsonl: 10/265 (57 s)
+final.jsonl: 20/265 (75 s)
+final.jsonl: 30/265 (91 s)
+final.jsonl: 40/265 (100 s)
+final.jsonl: 50/265 (109 s)
+final.jsonl: 60/265 (115 s)
+final.jsonl: 70/265 (121 s)
+final.jsonl: 80/265 (129 s)
+final.jsonl: 90/265 (135 s)
+final.jsonl: 100/265 (141 s)
+final.jsonl: 110/265 (145 s)
+final.jsonl: 120/265 (149 s)
+final.jsonl: 130/265 (152 s)
+final.jsonl: 140/265 (158 s)
+final.jsonl: 150/265 (162 s)
+final.jsonl: 160/265 (165 s)
+final.jsonl: 170/265 (169 s)
+final.jsonl: 180/265 (172 s)
+final.jsonl: 190/265 (174 s)
+final.jsonl: 200/265 (178 s)
+final.jsonl: 210/265 (180 s)
+final.jsonl: 220/265 (182 s)
+final.jsonl: 230/265 (185 s)
+final.jsonl: 240/265 (187 s)
+final.jsonl: 250/265 (188 s)
+final.jsonl: 260/265 (189 s)
+final.jsonl: 265/265 (190 s)
+{"max_iter": 1000, "max_sem_melhora": 300, "abelhas": 5, "np": 1, "rho": 0.2}
+  candidatas: [('A-n54-k7', 127.4), ('B-n64-k9', 108.2), ('A-n60-k9', 101.6), ('B-n57-k7', 94.6), ('B-n57-k9', 87.2), ('B-n51-k7', 56.4)]
+instância média: A-n54-k7
+>> ttt.py A-n54-k7 abelhas=5 np=1 rho=0.2 execucoes=100 tempo=300
+ttt_A-n54-k7.jsonl: 0 feitas, 100 pendentes
+ttt_A-n54-k7.jsonl: 10/100 (2 s)
+ttt_A-n54-k7.jsonl: 20/100 (4 s)
+ttt_A-n54-k7.jsonl: 30/100 (7 s)
+ttt_A-n54-k7.jsonl: 40/100 (9 s)
+ttt_A-n54-k7.jsonl: 50/100 (10 s)
+ttt_A-n54-k7.jsonl: 60/100 (12 s)
+ttt_A-n54-k7.jsonl: 70/100 (14 s)
+ttt_A-n54-k7.jsonl: 80/100 (15 s)
+ttt_A-n54-k7.jsonl: 90/100 (17 s)
+ttt_A-n54-k7.jsonl: 100/100 (19 s)
+ttt_A-n54-k7.jsonl: 100/100 execuções atingiram o ótimo; mediana 0.51 s
+>> ttt.py A-n54-k7 abelhas=5 np=1 rho=0.2 execucoes=100 tempo=300 recrutamento=0 sufixo=sem_recrutamento
+ttt_A-n54-k7_sem_recrutamento.jsonl: 0 feitas, 100 pendentes
+ttt_A-n54-k7_sem_recrutamento.jsonl: 10/100 (2 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 20/100 (3 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 30/100 (5 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 40/100 (7 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 50/100 (9 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 60/100 (10 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 70/100 (12 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 80/100 (14 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 90/100 (15 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 100/100 (17 s)
+ttt_A-n54-k7_sem_recrutamento.jsonl: 100/100 execuções atingiram o ótimo; mediana 0.52 s
+>> ilustra.py A-n33-k5
+semente 3: 671 -> retira [10, 27, 4, 12, 25, 5, 30] -> 782 -> RVND 671
+>> analisa.py A-n54-k7
+variantes: [{'variante': 'global', 'referencia': 'melhor global', 'reconstrucao': 'não', 'execucoes': 30, 'gap': 0.37832240840603126, 'otimos': 11, 't': 31.813999200003067, 'instancias': 10}, {'variante': 'diferente', 'referencia': 'melhor da iteração diferente da referência', 'reconstrucao': 'não', 'execucoes': 30, 'gap': 0.3676587502751622, 'otimos': 10, 't': 33.75002621332921, 'instancias': 10}, {'variante': 'global+E100', 'referencia': 'melhor global', 'reconstrucao': 'sim', 'execucoes': 30, 'gap': 0.1671277101882521, 'otimos': 17, 't': 32.731497916660736, 'instancias': 10}, {'variante': 'diferente+E100', 'referencia': 'melhor da iteração diferente da referência', 'reconstrucao': 'sim', 'execucoes': 30, 'gap': 0.18257480412023933, 'otimos': 16, 't': 33.38249821333059, 'instancias': 10}, {'variante': 'iteracao+E100', 'referencia': 'melhor da iteração', 'reconstrucao': 'sim', 'execucoes': 30, 'gap': 0.13087350003899648, 'otimos': 21, 't': 32.98739955332712, 'instancias': 10}]
+calibração, 5 melhores combinações:
+  B= 5 NP=1 rho=0.2: gap 0.000%, ótimo 15/15, t médio (A-n80/B-n78) 7.9 s, mediana 4.0 s
+  B=20 NP=1 rho=0.1: gap 0.000%, ótimo 15/15, t médio (A-n80/B-n78) 9.0 s, mediana 7.1 s
+  B=10 NP=3 rho=0.1: gap 0.000%, ótimo 15/15, t médio (A-n80/B-n78) 9.9 s, mediana 5.3 s
+  B= 5 NP=1 rho=0.1: gap 0.000%, ótimo 15/15, t médio (A-n80/B-n78) 10.6 s, mediana 10.7 s
+  B=10 NP=1 rho=0.1: gap 0.000%, ótimo 15/15, t médio (A-n80/B-n78) 11.2 s, mediana 5.4 s
+  Conjunto;Instâncias;gapMin médio (%);gapMédia médio (%);Instâncias com ótimo (Min5);Execuções no ótimo;Execuções;Tempo médio (s)
+  A;27;0,048;0,184;23;86;135;2,7
+  B;23;0,014;0,133;21;92;115;2,9
+  F;3;0,000;0,048;3;12;15;25,5
+  Total;53;0,031;0,154;47;190;265;4,1
+TTT: {'n': 100, 'atingiram': 100, 'mediana': 0.4953379499784205, 'media': 0.9031806630041683, 'minimo': 0.05091099999845028, 'maximo': 3.7017359000165015, 'mu': -0.11721639464423877, 'lam': 1.0984088858445515, 'tempo_limite': 300, 'p90': 2.318551700009266, 'otimo': 1167, 'abelhas': 5, 'np': 1, 'rho': 0.2, 'sem_recrutamento': {'n': 100, 'atingiram': 100, 'mediana': 0.514767100015888, 'media': 0.7971678089967463, 'minimo': 0.03858110000146553, 'maximo': 3.7289180999505334, 'mu': -0.08202385841884052, 'lam': 0.9390183967395407, 'tempo_limite': 300, 'p90': 1.7991856999869924, 'otimo': 1167}}
+>> verifica_solucoes.py
+265 soluções conferidas, 0 com problema
+PIPELINE CONCLUÍDO

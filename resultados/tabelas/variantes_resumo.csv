@@ -1,0 +1,6 @@
+Referência da iteração seguinte;Reconstrução (E = 100);gap médio (%);execuções no ótimo;tempo médio (s)
+melhor global;não;0,378;11/30;31,8
+melhor da iteração diferente da referência;não;0,368;10/30;33,8
+melhor global;sim;0,167;17/30;32,7
+melhor da iteração diferente da referência;sim;0,183;16/30;33,4
+melhor da iteração;sim;0,131;21/30;33,0

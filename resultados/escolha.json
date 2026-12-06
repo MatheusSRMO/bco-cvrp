@@ -1,0 +1,8 @@
+{
+ "abelhas": 5,
+ "np": 1,
+ "rho": 0.2,
+ "max_iter": 5000,
+ "max_sem_melhora": 2000,
+ "instancia_media": "B-n63-k10"
+}

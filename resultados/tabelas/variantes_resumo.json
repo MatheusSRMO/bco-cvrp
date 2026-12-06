@@ -1,0 +1,52 @@
+[
+ {
+  "variante": "global",
+  "referencia": "melhor global",
+  "reconstrucao": "não",
+  "execucoes": 30,
+  "gap": 0.37832240840603126,
+  "otimos": 11,
+  "t": 31.813999200003067,
+  "instancias": 10
+ },
+ {
+  "variante": "diferente",
+  "referencia": "melhor da iteração diferente da referência",
+  "reconstrucao": "não",
+  "execucoes": 30,
+  "gap": 0.3676587502751622,
+  "otimos": 10,
+  "t": 33.75002621332921,
+  "instancias": 10
+ },
+ {
+  "variante": "global+E100",
+  "referencia": "melhor global",
+  "reconstrucao": "sim",
+  "execucoes": 30,
+  "gap": 0.1671277101882521,
+  "otimos": 17,
+  "t": 32.731497916660736,
+  "instancias": 10
+ },
+ {
+  "variante": "diferente+E100",
+  "referencia": "melhor da iteração diferente da referência",
+  "reconstrucao": "sim",
+  "execucoes": 30,
+  "gap": 0.18257480412023933,
+  "otimos": 16,
+  "t": 33.38249821333059,
+  "instancias": 10
+ },
+ {
+  "variante": "iteracao+E100",
+  "referencia": "melhor da iteração",
+  "reconstrucao": "sim",
+  "execucoes": 30,
+  "gap": 0.13087350003899648,
+  "otimos": 21,
+  "t": 32.98739955332712,
+  "instancias": 10
+ }
+]
